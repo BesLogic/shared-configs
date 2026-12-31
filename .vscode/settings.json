@@ -167,13 +167,10 @@
    */
   "[html]": {
     "editor.defaultFormatter": "dprint.dprint",
-    // prettier and dprint's markup_fmt are likely to fail on Django Templates
-    // "editor.defaultFormatter": "vscode.html-language-features"
   },
-  "html.format.wrapAttributes": "force-expand-multiline",
-  // To match markup_fmt with dprint
-  // "html.format.indentInnerHtml": true,
-  // "html.format.extraLiners": "",
+  "[django-html]": {
+    "editor.defaultFormatter": "dprint.dprint",
+  },
 
   /*
    * CSS
