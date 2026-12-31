@@ -48,6 +48,8 @@
     "ms-python.python",
     "ms-python.vscode-pylance",
     "tamasfe.even-better-toml",
+    // Django
+    "batisteo.vscode-django",
     // PHP
     "bmewburn.vscode-intelephense-client",
     "xdebug.php-pack",
@@ -110,5 +112,7 @@
     "sonarsource.sonarlint-vscode",
     // Prefer using VSCode itself as a text editor
     "vscodevim.vim",
+    // Unmaintained since 2018, use batisteo.vscode-django instead
+    "bibhasdn.django-html",
   ],
 }
