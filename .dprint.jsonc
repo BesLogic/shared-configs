@@ -148,6 +148,7 @@
     "**/packages.lock.*.json", // NuGet per-arch pattern
     "**/coverage", // created on install by nx
     "**/.storybook/documentation.json",
+    "**/eslint-suppressions.json", // ESLint writes no final newline
     // capacitor folders
     "**/*/android/app",
     "**/*/ios/App",
